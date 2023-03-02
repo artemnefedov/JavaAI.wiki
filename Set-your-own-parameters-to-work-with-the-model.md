@@ -1,0 +1,2 @@
+#### After creating a class object you can set your parameters (model, temperature, image resolution, etc.).
+You can read more about the parameters on [API REFERENCE](https://platform.openai.com/docs/api-reference)
