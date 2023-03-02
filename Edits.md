@@ -4,7 +4,7 @@
 ```java
 Edits edits = new Edits("YOUR_API_KEY");
 ```
-2. Pass your query in the generateText() method parameter and enjoy the result.
+2. Pass your query in the editsText() method parameter and enjoy the result.
 ```java
 String result = edits.editsText("input text", "instruction");
 ```
